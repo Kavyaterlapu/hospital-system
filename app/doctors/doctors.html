@@ -1,0 +1,17 @@
+<h2>Available Doctors</h2>
+
+<ul>
+  <li *ngFor="let doctor of doctors"
+      appAvailable
+      [class.available]="doctor.available"
+      [class.not-available]="!doctor.available">
+
+    {{ doctor.name }} – {{ doctor.specialization }}
+
+    <span *ngIf="doctor.available">✔ Available</span>
+    <span *ngIf="!doctor.available">❌ Not Available</span>
+
+  </li>
+</ul>
+
+
