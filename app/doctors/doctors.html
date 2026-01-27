@@ -1,0 +1,12 @@
+<h2>Our Doctors</h2>
+
+<div *ngIf="doctors.length>0" class="status">
+  Available Doctors
+</div>
+
+<div *ngFor="let d of doctors" appHighlight class="card">
+  <h3>{{d.name}}</h3>
+  <p><b>Email:</b> {{d.email}}</p>
+  <p><b>City:</b> {{d.address.city}}</p>
+  <button routerLink="/appointments">Book Appointment</button>
+</div>

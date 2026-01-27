@@ -1,0 +1,28 @@
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#0d47a1;
+  padding:12px 20px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+.logo{
+  color:white;
+  font-size:20px;
+  font-weight:700;
+  letter-spacing:1px;
+}
+
+.links a{
+  color:white;
+  margin:0 12px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.links a:hover{
+  color:#bbdefb;
+  text-decoration:underline;
+}
